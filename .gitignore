@@ -1,0 +1,82 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+Thumbs.db
+
+# Xcode
+build/
+DerivedData/
+
+# C/C++ object and binary files
+*.o
+*.obj
+*.lo
+*.lai
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+a.out
+*.elf
+
+# Debug and symbol files
+*.dSYM/
+*.dSYM/**
+*.log
+
+# Coverage and test output
+coverage/
+*.gcno
+*.gcda
+
+# Compiled source and precompiled headers
+*.i
+*.ii
+*.s
+*.su
+*.gch
+*.pch
+
+# Build systems
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+Testing/
+
+# Common build folders
+build/
+bin/
+out/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# Vim, Emacs and backups
+*~
+*.swp
+*.swo
+._*
+*.tmp
+
+# Ccache
+.ccache/
+
+# Node/npm (if present)
+node_modules/
+npm-debug.log
+
+# Rust/Cargo (if present)
+/target/
+
+# Misc
+*.coverdata
